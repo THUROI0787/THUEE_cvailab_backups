@@ -1,0 +1,47 @@
+[2025-03-25 17:50:49,582][main_training_SGD_spikingtempb.py][line:161][INFO] Start training with args: {'epochs': 100, 'lr': 0.02, 'batch_size': 128, 'T': 2, 'momentum': 0.8, 'weight_decay': 5e-05, 'seed': 1000, 'lr_min_ratio': 0.2, 'lr_max_ratio': 1.2, 'phase1_epochs': 50, 'conv_norm': 0.3, 'time_reduce': 'mean', 'log': 'spikingtemp2'}
+[2025-03-25 17:52:49,500][main_training_SGD_spikingtempb.py][line:197][INFO] Epoch 0/100 [Phase 2] | Train Loss: 0.0161 | Train Acc: 99.56% | Test Acc: 92.24% | LRs: ['1.700e-02', '2.037e-02', '3.687e-03'] | 
+[2025-03-25 17:52:49,922][main_training_SGD_spikingtempb.py][line:210][INFO] New best accuracy: 92.24%, model saved.
+[2025-03-25 17:54:34,844][main_training_SGD_spikingtempb.py][line:197][INFO] Epoch 1/100 [Phase 2] | Train Loss: 0.0121 | Train Acc: 99.72% | Test Acc: 92.21% | LRs: ['1.612e-02', '1.922e-02', '3.391e-03'] | 
+[2025-03-25 17:56:21,557][main_training_SGD_spikingtempb.py][line:197][INFO] Epoch 2/100 [Phase 2] | Train Loss: 0.0348 | Train Acc: 98.84% | Test Acc: 92.27% | LRs: ['1.383e-02', '1.840e-02', '3.209e-03'] | 
+[2025-03-25 17:56:21,989][main_training_SGD_spikingtempb.py][line:210][INFO] New best accuracy: 92.27%, model saved.
+[2025-03-25 17:58:08,025][main_training_SGD_spikingtempb.py][line:197][INFO] Epoch 3/100 [Phase 2] | Train Loss: 0.0309 | Train Acc: 98.95% | Test Acc: 92.12% | LRs: ['1.088e-02', '1.380e-02', '2.748e-03'] | 
+[2025-03-25 17:59:52,054][main_training_SGD_spikingtempb.py][line:197][INFO] Epoch 4/100 [Phase 2] | Train Loss: 0.0280 | Train Acc: 99.05% | Test Acc: 92.43% | LRs: ['9.913e-03', '1.294e-02', '2.158e-03'] | 
+[2025-03-25 17:59:52,374][main_training_SGD_spikingtempb.py][line:210][INFO] New best accuracy: 92.43%, model saved.
+[2025-03-25 18:01:38,896][main_training_SGD_spikingtempb.py][line:197][INFO] Epoch 5/100 [Phase 2] | Train Loss: 0.0271 | Train Acc: 99.14% | Test Acc: 92.78% | LRs: ['9.893e-03', '9.893e-03', '1.963e-03'] | 
+[2025-03-25 18:01:39,228][main_training_SGD_spikingtempb.py][line:210][INFO] New best accuracy: 92.78%, model saved.
+[2025-03-25 18:03:25,426][main_training_SGD_spikingtempb.py][line:197][INFO] Epoch 6/100 [Phase 2] | Train Loss: 0.0255 | Train Acc: 99.14% | Test Acc: 92.53% | LRs: ['9.873e-03', '9.873e-03', '1.956e-03'] | 
+[2025-03-25 18:05:11,440][main_training_SGD_spikingtempb.py][line:197][INFO] Epoch 7/100 [Phase 2] | Train Loss: 0.0241 | Train Acc: 99.21% | Test Acc: 92.56% | LRs: ['9.853e-03', '1.012e-02', '1.948e-03'] | 
+[2025-03-25 18:06:52,960][main_training_SGD_spikingtempb.py][line:197][INFO] Epoch 8/100 [Phase 2] | Train Loss: 0.0237 | Train Acc: 99.22% | Test Acc: 92.49% | LRs: ['9.833e-03', '9.853e-03', '1.940e-03'] | 
+[2025-03-25 18:08:39,878][main_training_SGD_spikingtempb.py][line:197][INFO] Epoch 9/100 [Phase 2] | Train Loss: 0.0221 | Train Acc: 99.29% | Test Acc: 92.65% | LRs: ['9.812e-03', '1.097e-02', '1.933e-03'] | 
+[2025-03-25 18:10:25,593][main_training_SGD_spikingtempb.py][line:197][INFO] Epoch 10/100 [Phase 2] | Train Loss: 0.0218 | Train Acc: 99.33% | Test Acc: 92.66% | LRs: ['9.791e-03', '1.153e-02', '1.925e-03'] | 
+[2025-03-25 18:12:12,572][main_training_SGD_spikingtempb.py][line:197][INFO] Epoch 11/100 [Phase 2] | Train Loss: 0.0226 | Train Acc: 99.27% | Test Acc: 92.59% | LRs: ['9.770e-03', '1.101e-02', '1.917e-03'] | 
+[2025-03-25 18:13:54,354][main_training_SGD_spikingtempb.py][line:197][INFO] Epoch 12/100 [Phase 2] | Train Loss: 0.0214 | Train Acc: 99.31% | Test Acc: 92.69% | LRs: ['9.748e-03', '1.048e-02', '1.909e-03'] | 
+[2025-03-25 18:15:39,224][main_training_SGD_spikingtempb.py][line:197][INFO] Epoch 13/100 [Phase 2] | Train Loss: 0.0193 | Train Acc: 99.36% | Test Acc: 92.63% | LRs: ['9.726e-03', '9.764e-03', '1.901e-03'] | 
+[2025-03-25 18:17:23,646][main_training_SGD_spikingtempb.py][line:197][INFO] Epoch 14/100 [Phase 2] | Train Loss: 0.0191 | Train Acc: 99.38% | Test Acc: 92.76% | LRs: ['9.703e-03', '1.132e-02', '1.892e-03'] | 
+[2025-03-25 18:19:07,770][main_training_SGD_spikingtempb.py][line:197][INFO] Epoch 15/100 [Phase 2] | Train Loss: 0.0190 | Train Acc: 99.41% | Test Acc: 92.89% | LRs: ['9.679e-03', '9.708e-03', '1.884e-03'] | 
+[2025-03-25 18:19:08,086][main_training_SGD_spikingtempb.py][line:210][INFO] New best accuracy: 92.89%, model saved.
+[2025-03-25 18:20:50,042][main_training_SGD_spikingtempb.py][line:197][INFO] Epoch 16/100 [Phase 2] | Train Loss: 0.0202 | Train Acc: 99.38% | Test Acc: 92.59% | LRs: ['9.655e-03', '1.060e-02', '1.875e-03'] | 
+[2025-03-25 18:22:34,231][main_training_SGD_spikingtempb.py][line:197][INFO] Epoch 17/100 [Phase 2] | Train Loss: 0.0175 | Train Acc: 99.44% | Test Acc: 92.78% | LRs: ['9.630e-03', '1.116e-02', '1.866e-03'] | 
+[2025-03-25 18:24:18,987][main_training_SGD_spikingtempb.py][line:197][INFO] Epoch 18/100 [Phase 2] | Train Loss: 0.0159 | Train Acc: 99.54% | Test Acc: 92.65% | LRs: ['9.604e-03', '9.604e-03', '1.856e-03'] | 
+[2025-03-25 18:26:00,968][main_training_SGD_spikingtempb.py][line:197][INFO] Epoch 19/100 [Phase 2] | Train Loss: 0.0189 | Train Acc: 99.36% | Test Acc: 92.42% | LRs: ['9.577e-03', '9.763e-03', '1.846e-03'] | 
+[2025-03-25 18:27:41,602][main_training_SGD_spikingtempb.py][line:197][INFO] Epoch 20/100 [Phase 2] | Train Loss: 0.0169 | Train Acc: 99.47% | Test Acc: 92.60% | LRs: ['9.548e-03', '9.548e-03', '1.836e-03'] | 
+[2025-03-25 18:29:27,273][main_training_SGD_spikingtempb.py][line:197][INFO] Epoch 21/100 [Phase 2] | Train Loss: 0.0164 | Train Acc: 99.46% | Test Acc: 92.92% | LRs: ['9.519e-03', '1.007e-02', '1.826e-03'] | 
+[2025-03-25 18:29:27,699][main_training_SGD_spikingtempb.py][line:210][INFO] New best accuracy: 92.92%, model saved.
+[2025-03-25 18:31:12,875][main_training_SGD_spikingtempb.py][line:197][INFO] Epoch 22/100 [Phase 2] | Train Loss: 0.0167 | Train Acc: 99.45% | Test Acc: 92.64% | LRs: ['9.488e-03', '9.488e-03', '1.815e-03'] | 
+[2025-03-25 18:32:54,488][main_training_SGD_spikingtempb.py][line:197][INFO] Epoch 23/100 [Phase 2] | Train Loss: 0.0155 | Train Acc: 99.55% | Test Acc: 92.76% | LRs: ['9.455e-03', '9.455e-03', '1.803e-03'] | 
+[2025-03-25 18:34:36,854][main_training_SGD_spikingtempb.py][line:197][INFO] Epoch 24/100 [Phase 2] | Train Loss: 0.0152 | Train Acc: 99.55% | Test Acc: 92.69% | LRs: ['9.421e-03', '1.000e-02', '1.791e-03'] | 
+[2025-03-25 18:36:21,843][main_training_SGD_spikingtempb.py][line:197][INFO] Epoch 25/100 [Phase 2] | Train Loss: 0.0149 | Train Acc: 99.56% | Test Acc: 92.41% | LRs: ['9.385e-03', '1.012e-02', '1.778e-03'] | 
+[2025-03-25 18:38:07,162][main_training_SGD_spikingtempb.py][line:197][INFO] Epoch 26/100 [Phase 2] | Train Loss: 0.0157 | Train Acc: 99.54% | Test Acc: 92.77% | LRs: ['9.346e-03', '1.003e-02', '1.765e-03'] | 
+[2025-03-25 18:39:48,240][main_training_SGD_spikingtempb.py][line:197][INFO] Epoch 27/100 [Phase 2] | Train Loss: 0.0142 | Train Acc: 99.55% | Test Acc: 92.88% | LRs: ['9.305e-03', '1.017e-02', '1.751e-03'] | 
+[2025-03-25 18:41:32,981][main_training_SGD_spikingtempb.py][line:197][INFO] Epoch 28/100 [Phase 2] | Train Loss: 0.0135 | Train Acc: 99.59% | Test Acc: 92.87% | LRs: ['9.261e-03', '1.034e-02', '1.736e-03'] | 
+[2025-03-25 18:43:19,295][main_training_SGD_spikingtempb.py][line:197][INFO] Epoch 29/100 [Phase 2] | Train Loss: 0.0141 | Train Acc: 99.57% | Test Acc: 92.79% | LRs: ['9.213e-03', '9.818e-03', '1.719e-03'] | 
+[2025-03-25 18:45:08,340][main_training_SGD_spikingtempb.py][line:197][INFO] Epoch 30/100 [Phase 2] | Train Loss: 0.0131 | Train Acc: 99.62% | Test Acc: 92.52% | LRs: ['9.162e-03', '9.866e-03', '1.702e-03'] | 
+[2025-03-25 18:46:50,545][main_training_SGD_spikingtempb.py][line:197][INFO] Epoch 31/100 [Phase 2] | Train Loss: 0.0139 | Train Acc: 99.57% | Test Acc: 92.63% | LRs: ['9.106e-03', '1.001e-02', '1.683e-03'] | 
+[2025-03-25 18:48:35,074][main_training_SGD_spikingtempb.py][line:197][INFO] Epoch 32/100 [Phase 2] | Train Loss: 0.0126 | Train Acc: 99.64% | Test Acc: 92.65% | LRs: ['9.045e-03', '9.632e-03', '1.663e-03'] | 
+[2025-03-25 18:50:21,540][main_training_SGD_spikingtempb.py][line:197][INFO] Epoch 33/100 [Phase 2] | Train Loss: 0.0138 | Train Acc: 99.59% | Test Acc: 92.66% | LRs: ['8.977e-03', '9.403e-03', '1.641e-03'] | 
+[2025-03-25 18:52:08,710][main_training_SGD_spikingtempb.py][line:197][INFO] Epoch 34/100 [Phase 2] | Train Loss: 0.0137 | Train Acc: 99.59% | Test Acc: 92.70% | LRs: ['8.903e-03', '8.903e-03', '1.617e-03'] | 
+[2025-03-25 18:53:49,792][main_training_SGD_spikingtempb.py][line:197][INFO] Epoch 35/100 [Phase 2] | Train Loss: 0.0136 | Train Acc: 99.59% | Test Acc: 92.69% | LRs: ['8.820e-03', '8.820e-03', '1.590e-03'] | 
+[2025-03-25 18:55:34,919][main_training_SGD_spikingtempb.py][line:197][INFO] Epoch 36/100 [Phase 2] | Train Loss: 0.0124 | Train Acc: 99.63% | Test Acc: 92.71% | LRs: ['8.726e-03', '8.726e-03', '1.561e-03'] | 
+[2025-03-25 18:57:21,523][main_training_SGD_spikingtempb.py][line:197][INFO] Epoch 37/100 [Phase 2] | Train Loss: 0.0123 | Train Acc: 99.63% | Test Acc: 92.74% | LRs: ['8.620e-03', '8.620e-03', '1.528e-03'] | 
+[2025-03-25 18:59:04,824][main_training_SGD_spikingtempb.py][line:197][INFO] Epoch 38/100 [Phase 2] | Train Loss: 0.0112 | Train Acc: 99.66% | Test Acc: 92.86% | LRs: ['8.498e-03', '8.498e-03', '1.490e-03'] | 
+[2025-03-25 19:00:47,547][main_training_SGD_spikingtempb.py][line:197][INFO] Epoch 39/100 [Phase 2] | Train Loss: 0.0104 | Train Acc: 99.73% | Test Acc: 92.77% | LRs: ['8.356e-03', '8.520e-03', '1.448e-03'] | 

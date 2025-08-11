@@ -1,0 +1,29 @@
+Model: ckpt/vgg0.pth, Type: Binarized ({0,1}), Threshold: 0.0, Accuracy: 10.000%
+Model: ckpt/vgg0.pth, Type: Weights_sign, Accuracy: 10.000%
+Model: ckpt/vgg0.pth, Type: 4-bit Asymmetric, Accuracy: 91.930%
+Model: ckpt/vgg0.pth, Type: Weights Binarized (sign {-1,1}), Accuracy: 10.790%
+Model: ckpt/vgg0.pth, Type: 2-bit Asymmetric, Accuracy: 10.010%
+Model: ckpt/vgg0.pth, Type: 3-bit Asymmetric, Accuracy: 88.980%
+Model: ckpt/vgg0.pth, Type: 3-bit Asymmetric, Accuracy: 89.370%
+Model: ckpt/vgg0.pth, Type: 2-bit Asymmetric, Accuracy: 10.000%
+Model: ckpt/vgg0.pth, Type: 2-bit Asymmetric, Accuracy: 10.000%
+Model: ckpt/vgg0.pth, Type: 2-bit Asymmetric (Clip: 0.1%), Accuracy: 72.510%
+Model: ckpt/vgg0.pth, Type: 2-bit Asymmetric (Clip: 0.05%), Accuracy: 45.940%
+Model: ckpt/vgg0.pth, Type: 2-bit Asymmetric (Clip: 0.2%), Accuracy: 81.440%
+Model: ckpt/vgg0.pth, Type: 2-bit Asymmetric (Clip: 0.5%), Accuracy: 82.390%
+Model: ckpt/vgg0.pth, Type: 2-bit Asymmetric (Clip: 0.9%), Accuracy: 84.750%
+Model: ckpt/vgg0.pth, Type: 2-bit Asymmetric (Clip: 0.999%), Accuracy: 85.820%
+Model: ckpt/vgg0.pth, Type: 2-bit Asymmetric (Clip: 10.0%), Accuracy: 11.410%
+Model: ckpt/vgg0.pth, Type: 2-bit Asymmetric (Clip: 1.5%), Accuracy: 88.820%
+Model: ckpt/vgg0.pth, Type: 2-bit Asymmetric (Clip: 2.0%), Accuracy: 88.990%
+Model: ckpt/vgg0.pth, Type: 2-bit Asymmetric (Clip: 3.0%), Accuracy: 86.690%
+Model: ckpt/vgg0.pth, Type: 2-bit Asymmetric (Clip: 2.2%), Accuracy: 88.650%
+Model: ckpt/vgg0.pth, Type: 2-bit Asymmetric (Clip: 1.9%), Accuracy: 88.280%
+Model: ckpt/vgg0.pth, Type: 2-bit Asymmetric (Clip: 2.0%), Accuracy: 88.990%
+Model: ckpt/vgg0.pth, Type: 1-bit Asymmetric (Clip: 2.0%), Accuracy: 10.000%
+Model: ckpt/vgg0.pth, Type: 1-bit Asymmetric (Clip: 20.0%), Accuracy: 10.000%
+Model: ckpt/vgg0.pth, Type: 1-bit Asymmetric (Clip: 49.0%), Accuracy: 10.000%
+Model: ckpt/vgg0.pth, Type: 2-bit Asymmetric (Clip: 2.0%), Accuracy: 88.990%
+Model: ckpt/vgg0.pth, Type: 2-bit Asymmetric (Clip: 2.0%), Accuracy: 88.990%
+Model: ckpt/vgg0.pth, Type: All Params Binarized ({0,1}) (Clip for threshold: 1.0%, Mode: mean), Accuracy: 10.000%
+Model: ckpt/vgg0.pth, Type: All Params Binarized ({0,1}) (Clip for threshold: 5.0%, Mode: mean), Accuracy: 10.000%

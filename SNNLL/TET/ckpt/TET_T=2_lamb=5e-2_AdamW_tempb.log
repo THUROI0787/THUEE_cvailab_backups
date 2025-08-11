@@ -1,0 +1,150 @@
+[2025-03-25 13:56:46,409][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[0/150] Loss=689.03817 TrainAcc=31.910 TestAcc=42.410
+[2025-03-25 13:56:46,410][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.001, 0.001, 0.001]
+[2025-03-25 13:56:46,410][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 13:58:26,470][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[1/150] Loss=569.42508 TrainAcc=47.708 TestAcc=53.190
+[2025-03-25 13:58:26,471][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.001, 0.001, 0.001]
+[2025-03-25 13:58:26,471][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 14:00:08,186][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[2/150] Loss=492.34326 TrainAcc=57.056 TestAcc=61.480
+[2025-03-25 14:00:08,186][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.001, 0.001, 0.001]
+[2025-03-25 14:00:08,186][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 14:01:51,229][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[3/150] Loss=434.93575 TrainAcc=63.924 TestAcc=67.700
+[2025-03-25 14:01:51,229][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.001, 0.001, 0.001]
+[2025-03-25 14:01:51,229][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 14:03:34,713][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[4/150] Loss=388.62498 TrainAcc=69.204 TestAcc=69.460
+[2025-03-25 14:03:34,713][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.001, 0.001, 0.001]
+[2025-03-25 14:03:34,714][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 14:05:16,433][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[5/150] Loss=346.65187 TrainAcc=73.432 TestAcc=74.210
+[2025-03-25 14:05:16,433][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.0008548410915434289, 0.0006526949953657554, 0.0014985191803676384]
+[2025-03-25 14:05:16,433][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 14:06:59,358][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[6/150] Loss=315.98530 TrainAcc=76.888 TestAcc=76.580
+[2025-03-25 14:06:59,358][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.0007354357080481834, 0.0005643914587431474, 0.0012807140721588406]
+[2025-03-25 14:06:59,358][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 14:08:43,523][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[7/150] Loss=293.97068 TrainAcc=78.998 TestAcc=79.040
+[2025-03-25 14:08:43,523][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.0006465072085404236, 0.0004994694156115612, 0.0011015795719955]
+[2025-03-25 14:08:43,523][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 14:10:26,970][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[8/150] Loss=273.74055 TrainAcc=81.078 TestAcc=79.610
+[2025-03-25 14:10:26,971][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.0005763927426351809, 0.00044676715730174806, 0.0009681636341262213]
+[2025-03-25 14:10:26,971][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 14:12:08,408][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[9/150] Loss=257.87579 TrainAcc=82.586 TestAcc=81.710
+[2025-03-25 14:12:08,408][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.0005101729874674604, 0.00039381563286952837, 0.0008629745204504393]
+[2025-03-25 14:12:08,408][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 14:13:52,183][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[10/150] Loss=244.74344 TrainAcc=83.984 TestAcc=81.450
+[2025-03-25 14:13:52,183][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.00046635776558710053, 0.0003586383547390497, 0.0007636613745664058]
+[2025-03-25 14:13:52,184][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 14:15:36,473][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[11/150] Loss=234.42127 TrainAcc=84.934 TestAcc=83.030
+[2025-03-25 14:15:36,474][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.00044055980565898146, 0.00033219358998936785, 0.0006979210097964955]
+[2025-03-25 14:15:36,474][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 14:17:19,800][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[12/150] Loss=225.30736 TrainAcc=85.866 TestAcc=83.450
+[2025-03-25 14:17:19,801][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.0004428208326702058, 0.0003275123794545191, 0.000659166917746064]
+[2025-03-25 14:17:19,801][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 14:19:00,631][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[13/150] Loss=217.68004 TrainAcc=86.586 TestAcc=84.300
+[2025-03-25 14:19:00,631][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.0004443680736795935, 0.00033022105653764296, 0.0006624022543182115]
+[2025-03-25 14:19:00,632][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 14:20:44,739][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[14/150] Loss=210.54748 TrainAcc=87.354 TestAcc=84.110
+[2025-03-25 14:20:44,739][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.0004506003858682087, 0.00033482551613636864, 0.0006645682146277506]
+[2025-03-25 14:20:44,739][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 14:22:28,119][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[15/150] Loss=203.54524 TrainAcc=87.936 TestAcc=83.470
+[2025-03-25 14:22:28,119][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.00044003985044233123, 0.0003358693464418173, 0.0006737378492896324]
+[2025-03-25 14:22:28,119][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 14:24:12,167][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[16/150] Loss=198.47119 TrainAcc=88.556 TestAcc=84.980
+[2025-03-25 14:24:12,168][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.00043704666904676755, 0.00033041318453819505, 0.0006577998228269694]
+[2025-03-25 14:24:12,168][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 14:25:53,462][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[17/150] Loss=193.26288 TrainAcc=88.970 TestAcc=85.240
+[2025-03-25 14:25:53,463][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.00043317101005271294, 0.00033090864145170944, 0.0006531780473203713]
+[2025-03-25 14:25:53,463][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 14:27:36,937][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[18/150] Loss=189.03821 TrainAcc=89.458 TestAcc=85.150
+[2025-03-25 14:27:36,938][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.0004271030173418105, 0.00032641620943237064, 0.0006472391996382266]
+[2025-03-25 14:27:36,938][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 14:29:20,662][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[19/150] Loss=183.19721 TrainAcc=89.872 TestAcc=84.700
+[2025-03-25 14:29:20,663][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.0004185642598384579, 0.00032112543925891593, 0.0006380274272414021]
+[2025-03-25 14:29:20,663][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 14:31:06,493][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[20/150] Loss=178.26862 TrainAcc=90.330 TestAcc=85.850
+[2025-03-25 14:31:06,493][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.0004199386612534492, 0.0003219872581441703, 0.0006251291129782626]
+[2025-03-25 14:31:06,493][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 14:32:49,756][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[21/150] Loss=173.48724 TrainAcc=90.884 TestAcc=86.220
+[2025-03-25 14:32:49,756][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.00042899641042347034, 0.0003270044147636091, 0.0006270380349239677]
+[2025-03-25 14:32:49,757][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 14:34:34,121][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[22/150] Loss=170.72299 TrainAcc=91.208 TestAcc=86.610
+[2025-03-25 14:34:34,121][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.0004376550914196981, 0.00033066307704999255, 0.0006404152591864564]
+[2025-03-25 14:34:34,121][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 14:36:19,703][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[23/150] Loss=167.55866 TrainAcc=91.394 TestAcc=86.440
+[2025-03-25 14:36:19,703][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.0004553045883501482, 0.00034475457229005764, 0.0006531899658102645]
+[2025-03-25 14:36:19,703][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 14:38:04,364][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[24/150] Loss=164.84941 TrainAcc=91.676 TestAcc=87.050
+[2025-03-25 14:38:04,365][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.0004755716930115826, 0.00036851439182152224, 0.0006793734117429143]
+[2025-03-25 14:38:04,365][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 14:39:45,855][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[25/150] Loss=163.28158 TrainAcc=91.754 TestAcc=87.000
+[2025-03-25 14:39:45,855][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.0005131849817229367, 0.00038605886787598814, 0.0007094486764229089]
+[2025-03-25 14:39:45,856][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 14:41:28,992][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[26/150] Loss=161.36151 TrainAcc=91.854 TestAcc=86.960
+[2025-03-25 14:41:28,992][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.0005550369646146619, 0.00041992608060290276, 0.000765379510918371]
+[2025-03-25 14:41:28,992][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 14:43:12,980][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[27/150] Loss=160.43923 TrainAcc=92.096 TestAcc=86.760
+[2025-03-25 14:43:12,980][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.0005937016367296642, 0.00045048177447461104, 0.0008276031253044652]
+[2025-03-25 14:43:12,980][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 14:44:57,218][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[28/150] Loss=159.01187 TrainAcc=92.158 TestAcc=86.040
+[2025-03-25 14:44:57,219][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.0006458585041261578, 0.0004920119616156015, 0.0008850446215875213]
+[2025-03-25 14:44:57,219][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 14:46:39,471][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[29/150] Loss=159.55416 TrainAcc=92.080 TestAcc=86.090
+[2025-03-25 14:46:39,471][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.0007013044520509141, 0.0005292947013985829, 0.0009625656666616656]
+[2025-03-25 14:46:39,472][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 14:48:23,462][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[30/150] Loss=160.12215 TrainAcc=92.068 TestAcc=86.900
+[2025-03-25 14:48:23,462][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.0007889880847819827, 0.000584908471322685, 0.0010449487051594228]
+[2025-03-25 14:48:23,462][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 14:50:07,128][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[31/150] Loss=160.38924 TrainAcc=91.960 TestAcc=85.740
+[2025-03-25 14:50:07,129][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.0009038618583234171, 0.0006788387676798322, 0.0011753129216167462]
+[2025-03-25 14:50:07,129][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 14:51:50,114][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[32/150] Loss=165.46499 TrainAcc=91.474 TestAcc=85.940
+[2025-03-25 14:51:50,114][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.0010511223225131673, 0.0007922299964745335, 0.0013461054560039954]
+[2025-03-25 14:51:50,115][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 14:53:32,038][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[33/150] Loss=168.67222 TrainAcc=91.188 TestAcc=85.390
+[2025-03-25 14:53:32,039][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.0012787646416116858, 0.0009347195093215019, 0.0015650329243598608]
+[2025-03-25 14:53:32,039][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 14:55:15,489][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[34/150] Loss=177.54956 TrainAcc=90.288 TestAcc=85.290
+[2025-03-25 14:55:15,490][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.0015402673166789354, 0.0011662593580218203, 0.0019035015652847163]
+[2025-03-25 14:55:15,490][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 14:56:59,363][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[35/150] Loss=184.17588 TrainAcc=89.588 TestAcc=85.440
+[2025-03-25 14:56:59,363][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.001809094229373269, 0.0013929177412409185, 0.0022921882969598384]
+[2025-03-25 14:56:59,363][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 14:58:42,693][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[36/150] Loss=188.38587 TrainAcc=89.154 TestAcc=85.270
+[2025-03-25 14:58:42,694][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.0021278567599627663, 0.0016239235938307417, 0.0026915725425558394]
+[2025-03-25 14:58:42,694][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 15:00:27,378][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[37/150] Loss=194.88407 TrainAcc=88.658 TestAcc=86.360
+[2025-03-25 15:00:27,379][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.0025214586788268514, 0.001984482886356097, 0.003165024706002621]
+[2025-03-25 15:00:27,379][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 15:02:12,638][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[38/150] Loss=198.98913 TrainAcc=88.194 TestAcc=84.070
+[2025-03-25 15:02:12,639][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.0032731088111090105, 0.0023795713753521795, 0.0037495180867558103]
+[2025-03-25 15:02:12,639][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 15:03:56,469][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[39/150] Loss=211.83464 TrainAcc=87.020 TestAcc=82.420
+[2025-03-25 15:03:56,469][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.0038876814925034933, 0.0030962888602589873, 0.004865998321889455]
+[2025-03-25 15:03:56,469][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 15:05:38,959][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[40/150] Loss=214.21325 TrainAcc=86.898 TestAcc=83.670
+[2025-03-25 15:05:38,959][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.004754942470039511, 0.0037966224123862514, 0.005778153793450967]
+[2025-03-25 15:05:38,959][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 15:07:21,063][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[41/150] Loss=219.31515 TrainAcc=86.404 TestAcc=83.720
+[2025-03-25 15:07:21,063][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.006107745107963818, 0.004831923714646384, 0.007065282807228665]
+[2025-03-25 15:07:21,063][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 15:09:04,988][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[42/150] Loss=227.73148 TrainAcc=85.660 TestAcc=83.800
+[2025-03-25 15:09:04,989][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.007942685738086586, 0.006619326899618852, 0.00907298028606459]
+[2025-03-25 15:09:04,989][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 15:10:48,110][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[43/150] Loss=236.00286 TrainAcc=85.132 TestAcc=81.060
+[2025-03-25 15:10:48,110][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.011037270450953318, 0.008765517120438989, 0.011790073961327929]
+[2025-03-25 15:10:48,110][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 15:12:30,907][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[44/150] Loss=251.04014 TrainAcc=83.684 TestAcc=81.630
+[2025-03-25 15:12:30,907][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.01451176644658928, 0.011721153050336173, 0.016386903104900076]
+[2025-03-25 15:12:30,908][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 15:14:13,341][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[45/150] Loss=259.32165 TrainAcc=83.098 TestAcc=78.660
+[2025-03-25 15:14:13,341][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.020142790200117153, 0.016902667123086194, 0.01992469143916446]
+[2025-03-25 15:14:13,341][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 15:15:57,147][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[46/150] Loss=274.18810 TrainAcc=82.004 TestAcc=79.480
+[2025-03-25 15:15:57,147][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.026082428062471984, 0.02300962321516857, 0.025956713097024853]
+[2025-03-25 15:15:57,147][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 15:17:41,179][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[47/150] Loss=280.99331 TrainAcc=81.468 TestAcc=77.030
+[2025-03-25 15:17:41,179][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.034168708359079224, 0.031003568115840457, 0.034660279475307476]
+[2025-03-25 15:17:41,179][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 15:19:23,372][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[48/150] Loss=293.89180 TrainAcc=80.452 TestAcc=66.640
+[2025-03-25 15:19:23,373][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.044844983192215554, 0.04063262620202216, 0.04699771536805364]
+[2025-03-25 15:19:23,373][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]
+[2025-03-25 15:21:05,972][main_training_AdamW_tempb.py][line:202][INFO] Epoch:[49/150] Loss=318.93635 TrainAcc=78.028 TestAcc=69.960
+[2025-03-25 15:21:05,972][main_training_AdamW_tempb.py][line:203][INFO] Current LRs: [0.05990269858506879, 0.054220523601549955, 0.059641188196962305]
+[2025-03-25 15:21:05,972][main_training_AdamW_tempb.py][line:204][INFO] Current WDs: [0.0003, 0.0003, 0]

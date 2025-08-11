@@ -1,0 +1,27 @@
+# 加入了weight_decay
+[2025-03-25 09:14:00,613][main_training_Adam_tempb.py][line:141][INFO] Epoch:[0/150]	 loss=1.79957	 train_acc=29.860	 test_acc=40.470
+[2025-03-25 09:14:00,613][main_training_Adam_tempb.py][line:144][INFO] New best accuracy: 40.470
+[2025-03-25 09:15:45,681][main_training_Adam_tempb.py][line:141][INFO] Epoch:[1/150]	 loss=1.50368	 train_acc=46.308	 test_acc=49.770
+[2025-03-25 09:15:45,681][main_training_Adam_tempb.py][line:144][INFO] New best accuracy: 49.770
+[2025-03-25 09:17:31,691][main_training_Adam_tempb.py][line:141][INFO] Epoch:[2/150]	 loss=1.31012	 train_acc=55.830	 test_acc=61.190
+[2025-03-25 09:17:31,691][main_training_Adam_tempb.py][line:144][INFO] New best accuracy: 61.190
+[2025-03-25 09:19:17,594][main_training_Adam_tempb.py][line:141][INFO] Epoch:[3/150]	 loss=1.18021	 train_acc=62.226	 test_acc=64.900
+[2025-03-25 09:19:17,595][main_training_Adam_tempb.py][line:144][INFO] New best accuracy: 64.900
+[2025-03-25 09:20:59,799][main_training_Adam_tempb.py][line:141][INFO] Epoch:[4/150]	 loss=1.09501	 train_acc=65.900	 test_acc=68.490
+[2025-03-25 09:20:59,800][main_training_Adam_tempb.py][line:144][INFO] New best accuracy: 68.490
+[2025-03-25 09:22:46,406][main_training_Adam_tempb.py][line:141][INFO] Epoch:[5/150]	 loss=1.01499	 train_acc=69.654	 test_acc=69.290
+[2025-03-25 09:22:46,406][main_training_Adam_tempb.py][line:144][INFO] New best accuracy: 69.290
+[2025-03-25 09:24:34,677][main_training_Adam_tempb.py][line:141][INFO] Epoch:[6/150]	 loss=0.97611	 train_acc=71.414	 test_acc=73.530
+[2025-03-25 09:24:34,678][main_training_Adam_tempb.py][line:144][INFO] New best accuracy: 73.530
+[2025-03-25 09:26:28,962][main_training_Adam_tempb.py][line:141][INFO] Epoch:[7/150]	 loss=0.95699	 train_acc=72.422	 test_acc=74.240
+[2025-03-25 09:26:28,963][main_training_Adam_tempb.py][line:144][INFO] New best accuracy: 74.240
+[2025-03-25 09:28:52,512][main_training_Adam_tempb.py][line:141][INFO] Epoch:[8/150]	 loss=2.20537	 train_acc=10.124	 test_acc=10.000
+[2025-03-25 09:31:18,736][main_training_Adam_tempb.py][line:141][INFO] Epoch:[9/150]	 loss=2.19097	 train_acc=9.686	 test_acc=10.000
+[2025-03-25 09:33:44,315][main_training_Adam_tempb.py][line:141][INFO] Epoch:[10/150]	 loss=nan	 train_acc=9.984	 test_acc=10.000
+[2025-03-25 09:36:09,413][main_training_Adam_tempb.py][line:141][INFO] Epoch:[11/150]	 loss=nan	 train_acc=10.000	 test_acc=10.000
+[2025-03-25 09:38:36,551][main_training_Adam_tempb.py][line:141][INFO] Epoch:[12/150]	 loss=nan	 train_acc=10.000	 test_acc=10.000
+[2025-03-25 09:41:01,460][main_training_Adam_tempb.py][line:141][INFO] Epoch:[13/150]	 loss=nan	 train_acc=10.000	 test_acc=10.000
+[2025-03-25 09:43:28,003][main_training_Adam_tempb.py][line:141][INFO] Epoch:[14/150]	 loss=nan	 train_acc=10.000	 test_acc=10.000
+[2025-03-25 09:45:55,063][main_training_Adam_tempb.py][line:141][INFO] Epoch:[15/150]	 loss=nan	 train_acc=10.000	 test_acc=10.000
+[2025-03-25 09:48:19,126][main_training_Adam_tempb.py][line:141][INFO] Epoch:[16/150]	 loss=nan	 train_acc=10.000	 test_acc=10.000
+[2025-03-25 09:50:48,422][main_training_Adam_tempb.py][line:141][INFO] Epoch:[17/150]	 loss=nan	 train_acc=10.000	 test_acc=10.000
